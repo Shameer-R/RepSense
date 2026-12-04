@@ -24,7 +24,8 @@ Features include:
 - Pandas
 - NumPy
 - Matplotlib
-- Scikit-learn (planned)
+- Scikit-learn
+- PyTorch
 - Jupyter Notebook
 
 ## Current Progress
