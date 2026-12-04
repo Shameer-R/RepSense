@@ -37,8 +37,8 @@ Features include:
 - [x] Extract features from sensor readings
 - [x] Train baseline model
 - [x] Train and evaluate Random Forest
-- [ ] Train a deep learning model
-- [ ] Compare performance among models
+- [x] Train a deep learning model
+- [x] Compare performance among models
 
 ## Future Improvements
 
